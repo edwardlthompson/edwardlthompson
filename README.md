@@ -94,22 +94,7 @@ Import, transform, and present structured information safely.
 ·
 <img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
 ·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 33
-</sub>
-</td>
-<td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/screen-wakelock-detector">
-<img src="https://raw.githubusercontent.com/edwardlthompson/screen-wakelock-detector/main/branding/assets/app-icon-512.png" alt="screen-wakelock-detector" width="64" />
-</a><br/>
-<a href="https://github.com/edwardlthompson/screen-wakelock-detector"><sub>screen-wakelock-detector</sub></a>
-<br/><sub>
-<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 28
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 35
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
@@ -124,14 +109,29 @@ Import, transform, and present structured information safely.
 ·
 <img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
 ·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 19
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 25
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/Argus">
-<img src="https://raw.githubusercontent.com/edwardlthompson/edwardlthompson/main/assets/argus-icons/Argus.png" alt="Argus" width="64" />
+<a href="https://github.com/edwardlthompson/screen-wakelock-detector">
+<img src="https://raw.githubusercontent.com/edwardlthompson/screen-wakelock-detector/main/branding/assets/app-icon-512.png" alt="screen-wakelock-detector" width="64" />
 </a><br/>
-<a href="https://github.com/edwardlthompson/Argus"><sub>Argus</sub></a>
+<a href="https://github.com/edwardlthompson/screen-wakelock-detector"><sub>screen-wakelock-detector</sub></a>
+<br/><sub>
+<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 27
+</sub>
+</td>
+<td align="center" valign="top" width="14%">
+<a href="https://github.com/edwardlthompson/iris">
+<img src="https://raw.githubusercontent.com/edwardlthompson/iris/main/branding/assets/app-icon-512.png" alt="iris" width="64" />
+</a><br/>
+<a href="https://github.com/edwardlthompson/iris"><sub>iris</sub></a>
 <br/><sub>
 <img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
 ·
@@ -173,10 +173,10 @@ Import, transform, and present structured information safely.
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/iris">
-<img src="https://raw.githubusercontent.com/edwardlthompson/iris/main/branding/assets/app-icon-512.png" alt="iris" width="64" />
+<a href="https://github.com/edwardlthompson/Argus">
+<img src="https://raw.githubusercontent.com/edwardlthompson/edwardlthompson/main/assets/argus-icons/Argus.png" alt="Argus" width="64" />
 </a><br/>
-<a href="https://github.com/edwardlthompson/iris"><sub>iris</sub></a>
+<a href="https://github.com/edwardlthompson/Argus"><sub>Argus</sub></a>
 <br/><sub>
 <img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
 ·
@@ -184,7 +184,7 @@ Import, transform, and present structured information safely.
 ·
 <img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
 ·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 14
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 12
 </sub>
 </td>
 </tr>
@@ -194,21 +194,6 @@ Import, transform, and present structured information safely.
 <img src="https://raw.githubusercontent.com/edwardlthompson/MultiAppShare-/main/branding/assets/app-icon-512.png" alt="MultiAppShare-" width="64" />
 </a><br/>
 <a href="https://github.com/edwardlthompson/MultiAppShare-"><sub>MultiAppShare-</sub></a>
-<br/><sub>
-<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 1
-·
-<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 10
-</sub>
-</td>
-<td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/trendalgo-bot">
-<img src="https://raw.githubusercontent.com/edwardlthompson/trendalgo-bot/main/branding/assets/app-icon-512.png" alt="trendalgo-bot" width="64" />
-</a><br/>
-<a href="https://github.com/edwardlthompson/trendalgo-bot"><sub>trendalgo-bot</sub></a>
 <br/><sub>
 <img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 1
 ·
@@ -235,21 +220,6 @@ Import, transform, and present structured information safely.
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/continuum-calendar">
-<img src="https://raw.githubusercontent.com/edwardlthompson/continuum-calendar/main/branding/assets/app-icon-512.png" alt="continuum-calendar" width="64" />
-</a><br/>
-<a href="https://github.com/edwardlthompson/continuum-calendar"><sub>continuum-calendar</sub></a>
-<br/><sub>
-<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 9
-</sub>
-</td>
-<td align="center" valign="top" width="14%">
 <a href="https://github.com/edwardlthompson/prism-mail">
 <img src="https://raw.githubusercontent.com/edwardlthompson/prism-mail/main/branding/assets/app-icon-512.png" alt="prism-mail" width="64" />
 </a><br/>
@@ -262,6 +232,36 @@ Import, transform, and present structured information safely.
 <img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
 ·
 <img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 9
+</sub>
+</td>
+<td align="center" valign="top" width="14%">
+<a href="https://github.com/edwardlthompson/trendalgo-bot">
+<img src="https://raw.githubusercontent.com/edwardlthompson/trendalgo-bot/main/branding/assets/app-icon-512.png" alt="trendalgo-bot" width="64" />
+</a><br/>
+<a href="https://github.com/edwardlthompson/trendalgo-bot"><sub>trendalgo-bot</sub></a>
+<br/><sub>
+<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 1
+·
+<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 8
+</sub>
+</td>
+<td align="center" valign="top" width="14%">
+<a href="https://github.com/edwardlthompson/QuickMediaIngest">
+<img src="https://raw.githubusercontent.com/edwardlthompson/QuickMediaIngest/main/branding/assets/app-icon-512.png" alt="QuickMediaIngest" width="64" />
+</a><br/>
+<a href="https://github.com/edwardlthompson/QuickMediaIngest"><sub>QuickMediaIngest</sub></a>
+<br/><sub>
+<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 7
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
@@ -297,36 +297,6 @@ Import, transform, and present structured information safely.
 </tr>
 <tr>
 <td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/QuickMediaIngest">
-<img src="https://raw.githubusercontent.com/edwardlthompson/QuickMediaIngest/main/branding/assets/app-icon-512.png" alt="QuickMediaIngest" width="64" />
-</a><br/>
-<a href="https://github.com/edwardlthompson/QuickMediaIngest"><sub>QuickMediaIngest</sub></a>
-<br/><sub>
-<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 6
-</sub>
-</td>
-<td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/SyncMark">
-<img src="https://raw.githubusercontent.com/edwardlthompson/SyncMark/main/branding/assets/app-icon-512.png" alt="SyncMark" width="64" />
-</a><br/>
-<a href="https://github.com/edwardlthompson/SyncMark"><sub>SyncMark</sub></a>
-<br/><sub>
-<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
-·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 6
-</sub>
-</td>
-<td align="center" valign="top" width="14%">
 <a href="https://github.com/edwardlthompson/point-and-shoot">
 <img src="https://raw.githubusercontent.com/edwardlthompson/point-and-shoot/main/branding/assets/app-icon-512.png" alt="point-and-shoot" width="64" />
 </a><br/>
@@ -338,7 +308,22 @@ Import, transform, and present structured information safely.
 ·
 <img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
 ·
-<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 2
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 3
+</sub>
+</td>
+<td align="center" valign="top" width="14%">
+<a href="https://github.com/edwardlthompson/continuum-calendar">
+<img src="https://raw.githubusercontent.com/edwardlthompson/continuum-calendar/main/branding/assets/app-icon-512.png" alt="continuum-calendar" width="64" />
+</a><br/>
+<a href="https://github.com/edwardlthompson/continuum-calendar"><sub>continuum-calendar</sub></a>
+<br/><sub>
+<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 5
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
@@ -401,8 +386,6 @@ Import, transform, and present structured information safely.
 <img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 2
 </sub>
 </td>
-</tr>
-<tr>
 <td align="center" valign="top" width="14%">
 <a href="https://github.com/edwardlthompson/HermesLauncher">
 <img src="https://raw.githubusercontent.com/edwardlthompson/HermesLauncher/main/branding/assets/app-icon-512.png" alt="HermesLauncher" width="64" />
@@ -418,6 +401,8 @@ Import, transform, and present structured information safely.
 <img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 1
 </sub>
 </td>
+</tr>
+<tr>
 <td align="center" valign="top" width="14%">
 <a href="https://github.com/edwardlthompson/lineage-lens">
 <img src="https://raw.githubusercontent.com/edwardlthompson/lineage-lens/main/branding/assets/app-icon-512.png" alt="lineage-lens" width="64" />
@@ -434,10 +419,10 @@ Import, transform, and present structured information safely.
 </sub>
 </td>
 <td align="center" valign="top" width="14%">
-<a href="https://github.com/edwardlthompson/takein-sms">
-<img src="https://raw.githubusercontent.com/edwardlthompson/takein-sms/main/branding/assets/app-icon-512.png" alt="takein-sms" width="64" />
+<a href="https://github.com/edwardlthompson/SyncMark">
+<img src="https://raw.githubusercontent.com/edwardlthompson/SyncMark/main/branding/assets/app-icon-512.png" alt="SyncMark" width="64" />
 </a><br/>
-<a href="https://github.com/edwardlthompson/takein-sms"><sub>takein-sms</sub></a>
+<a href="https://github.com/edwardlthompson/SyncMark"><sub>SyncMark</sub></a>
 <br/><sub>
 <img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
 ·
@@ -453,6 +438,21 @@ Import, transform, and present structured information safely.
 <img src="https://raw.githubusercontent.com/edwardlthompson/QRaft/main/branding/assets/app-icon-512.png" alt="QRaft" width="64" />
 </a><br/>
 <a href="https://github.com/edwardlthompson/QRaft"><sub>QRaft</sub></a>
+<br/><sub>
+<img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/eye-16.svg" alt="Watching" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/repo-forked-16.svg" alt="Forks" width="12" height="12" /> 0
+·
+<img src="./assets/octicons/pulse-16.svg" alt="Views" width="12" height="12" /> 1
+</sub>
+</td>
+<td align="center" valign="top" width="14%">
+<a href="https://github.com/edwardlthompson/takein-sms">
+<img src="https://raw.githubusercontent.com/edwardlthompson/takein-sms/main/branding/assets/app-icon-512.png" alt="takein-sms" width="64" />
+</a><br/>
+<a href="https://github.com/edwardlthompson/takein-sms"><sub>takein-sms</sub></a>
 <br/><sub>
 <img src="./assets/octicons/star-16.svg" alt="Stars" width="12" height="12" /> 0
 ·
